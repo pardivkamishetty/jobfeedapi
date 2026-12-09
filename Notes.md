@@ -1,0 +1,7 @@
+- Some fresher jobs were missing because experience ranges were not read correctly.
+- City names with different capital letters were treated as different cities.
+- Duplicate jobs were not removed when company, title or city names had different letter cases.
+- Fixed these issues so job details are cleaned and handled consistently.
+- Added job search by city, role and experience level.
+- Added sorting so the newest job postings appear first.
+- Removed the Navi Mumbai to Mumbai alias to avoid treating two different cities as the same.
